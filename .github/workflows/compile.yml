@@ -65,6 +65,8 @@ jobs:
           $CLI core update-index
           $CLI core install rp2040:rp2040@5.7.0
 
+                    $CLI lib update-index || true
+
           install_one() {
             local trim_lib="$1"
             case "$trim_lib" in
